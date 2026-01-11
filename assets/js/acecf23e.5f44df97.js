@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkphysical_ai_book=globalThis.webpackChunkphysical_ai_book||[]).push([[1903],{1912(o){o.exports=JSON.parse('{"blogBasePath":"/book/blog","blogTitle":"Blog","authorsListPath":"/book/blog/authors"}')}}]);
